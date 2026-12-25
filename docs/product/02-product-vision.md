@@ -4,6 +4,7 @@
 > **Market:** Conakry, Guinea (expansion: Francophone West Africa)
 > **Date:** February 2026
 > **Author:** Ablo — Product Owner
+> **Note:** Déftar was the working name of B'tiki. Figures without a source are assumptions to test.
 
 ---
 
@@ -19,7 +20,7 @@ Most retailers have no idea how much they actually sell in a day, what their pro
 
 On top of this blindness, the typical boutiquier in Conakry extends credit to 60-70% of regular customers. Debts are tracked in paper notebooks — or worse, in memory. Pages get torn, ink fades, notebooks get lost in rain. Customers dispute amounts. The shopkeeper, lacking proof, either absorbs the loss or creates social conflict.
 
-**The result:** An estimated 15-25% of credit-based sales are never collected. For a retailer earning 3 million GNF/month ($350 USD), that's 450,000-750,000 GNF ($50-85 USD) lost monthly — money that would feed their family, pay school fees, or reinvest in stock. And beyond uncollected debt, the deeper problem is that no retailer truly knows if their business is profitable.
+**The result:** An estimated 15-25% of credit-based sales are never collected. For a retailer who sells 1 million GNF a month on credit, that would be 150,000-250,000 GNF lost monthly — money that would feed their family, pay school fees, or reinvest in stock. And beyond uncollected debt, the deeper problem is that no retailer truly knows if their business is profitable.
 
 ### Who Suffers
 
@@ -106,7 +107,7 @@ The app is designed from scratch for the Guinean context — GNF currency, Susu/
 | **Literacy design** | Designed for low but non-zero literacy | Designed for **zero literacy** — icon + voice first |
 | **Connectivity** | Offline-capable but cloud-synced | Offline-native — cloud is optional |
 | **Cultural context** | Indian kirana store norms | West African boutique norms, Islamic commercial ethics |
-| **Market** | Saturated (India has 5+ competitors) | Greenfield — nothing exists for Francophone West Africa |
+| **Market** | Saturated (India has 5+ competitors) | Francophone West Africa — competitors still to be checked |
 
 ### Why Not a Generic Accounting App (Wave, Zoho, etc.)?
 
@@ -114,7 +115,7 @@ These tools assume literacy, connectivity, and Western business structures. They
 
 ### Core Differentiator
 
-**Déftar is the only digital ledger built from the ground up for zero-literacy, offline-first, Francophone West African informal retail.**
+**Déftar is designed from the ground up for zero-literacy, offline-first, Francophone West African informal retail.**
 
 ---
 

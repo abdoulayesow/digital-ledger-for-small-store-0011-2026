@@ -2,6 +2,7 @@
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project Overview
+- Status: unfinished prototype. Sign-in and server sync do not work yet; see "Known problems" in README.md
 - B'tiki: offline-first digital ledger PWA for small Guinean retailers and walking vendors
 - Tracks daily sales, manages customer credit, and provides business visibility
 - Replaces paper notebooks (cahiers) for sales tracking and credit management
@@ -9,11 +10,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - Architecture principle: "The phone is the database. The server is the backup."
 
 ## Tech Stack
-- Frontend: Next.js 15 + React 19 + TypeScript (app/ui/)
+- Frontend: Next.js 16 + React 19 + TypeScript (app/ui/)
 - Database: PostgreSQL via Neon + Prisma (app/db/)
-- UI: shadcn/ui + Tailwind CSS
+- UI: custom components + Tailwind CSS
 - Offline: IndexedDB via Dexie.js + custom sync engine
-- Auth: Phone number + OTP (SMS), country code +224
+- Auth: Phone number + PIN, country code +224
 - PWA: Service worker for installability and offline support
 
 ## Project Structure
@@ -21,7 +22,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 app/
 ├── ui/                    # Frontend (Next.js App Router)
 │   ├── app/              # Pages and API routes
-│   ├── components/       # shadcn/ui + custom components
+│   ├── components/       # Custom components
 │   └── lib/
 │       ├── i18n/         # Translations (su.ts, ff.ts, man.ts, fr.ts)
 │       ├── hooks/        # Custom hooks
@@ -29,8 +30,7 @@ app/
 │       └── utils/        # Utilities
 └── db/                   # Backend database layer
     ├── prisma/
-    │   ├── schema.prisma
-    │   └── migrations/
+    │   └── schema.prisma
     └── lib/
         └── prisma.ts     # Prisma client singleton
 ```
@@ -84,7 +84,7 @@ new Intl.NumberFormat("fr-GN", {
 ### i18n — 4 Languages
 - Susu (su), Pular (ff), Malinké (man), French (fr)
 - Icon-first, text-second design (60%+ users have limited literacy)
-- Voice input/output via Web Speech API + pre-recorded clips
+- Voice input/output is planned, not built
 - All user-facing text must use translation hooks
 
 ### Offline-First Patterns
@@ -104,7 +104,7 @@ export async function GET(req: NextRequest, { params }: RouteParams) {
 ```
 
 ### Components
-- Use shadcn/ui components
+- Reuse the components in app/ui/components/
 - Touch targets ≥ 48dp
 - High contrast, large fonts (≥16sp)
 - Dark mode default (battery optimization)
