@@ -46,3 +46,7 @@ pnpm-debug.log*
 public/sw.js
 public/workbox-*.js
 public/sw.js.map
+
+# Local Claude Code files and session notes
+.claude/settings.local.json
+docs/summaries/
